@@ -33,6 +33,8 @@ A Fabric mod for **Minecraft 1.20.1** that adds a *Starter Gift* screen — pres
 
 ## Download
 
+- CurseForge: https://www.curseforge.com/minecraft/mc-mods/starter-gift
+
 - [Releases](../../releases) — `starter-gift-1.1.0.jar`
 - Or download the jar directly from this repository.
 
