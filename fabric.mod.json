@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "starter-gift",
+  "version": "1.1.0",
+  "name": "Starter Gift (K Menu)",
+  "description": "Press K to open the starter kit screen. Regular players claim once; OP level 2+ can claim repeatedly. Also available via /gift.",
+  "authors": [
+    "Doubao"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.doubao.gift.GiftMod"
+    ],
+    "client": [
+      "com.doubao.gift.GiftClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.20.1",
+    "fabric-api": "*"
+  }
+}
